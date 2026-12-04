@@ -2,7 +2,7 @@
 Responsive personal portfolio website built with **HTML5**, **CSS3**, and **JavaScript** showcasing academic background, technical skills, and software projects.
 
 ## Live Demo
-Hosted via GitHub Pages: `https://aasthasen05.github.io/Portfolio`
+Hosted via GitHub Pages: `https://aasthasen05.github.io/Portfolio/`
 
 ## Features
 * **Responsive Layout:** Adapts across desktop, tablet, and mobile viewports using CSS Grid and Flexbox.
